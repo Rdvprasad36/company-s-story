@@ -14,6 +14,3 @@ Status: planning. Code not started.
 - docs/WORKFLOW.md: how each task is done
 - .agents/workflows/phase.md: repeatable /phase command
 - src/data/filings.json: sample input
-
-## Before submitting, replace this section with
-Live link, how to run, problems found and how each is handled, known limits.
